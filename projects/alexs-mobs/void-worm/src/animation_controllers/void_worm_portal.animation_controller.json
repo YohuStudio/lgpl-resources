@@ -1,0 +1,21 @@
+{
+  "format_version": "1.10.0",
+  "animation_controllers": {
+    "controller.animation.yh_cultivation.void_worm_portal.general": {
+      "initial_state": "default",
+      "states": {
+        "default": {
+          "animations": [
+            "none"
+          ],
+          "particle_effects": [
+            {
+              "effect": "portal_particle",
+              "locator": "locator"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

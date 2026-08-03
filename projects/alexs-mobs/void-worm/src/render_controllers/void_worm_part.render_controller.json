@@ -1,0 +1,66 @@
+{
+  "format_version": "1.8.0",
+  "render_controllers": {
+    "controller.render.yh_cultivation.void_worm_part.default": {
+      "arrays": {
+        "geometries": {
+          "array.geos": [
+            "geometry.body",
+            "geometry.tail"
+          ]
+        },
+        "textures": {
+          "array.normal": [
+            "texture.body",
+            "texture.tail"
+          ],
+          "array.hurt": [
+            "texture.body_hurt",
+            "texture.tail_hurt"
+          ]
+        }
+      },
+      "materials": [
+        {
+          "*": "material.default"
+        }
+      ],
+      "geometry": "array.geos[math.clamp(query.variant, 0, 1)]",
+      "textures": [
+        "query.mark_variant > 0 ? array.hurt[math.clamp(query.variant, 0, 1)] : array.normal[math.clamp(query.variant, 0, 1)]"
+      ]
+    },
+    "controller.render.yh_cultivation.void_worm_part.glow": {
+      "arrays": {
+        "geometries": {
+          "array.geos": [
+            "geometry.body",
+            "geometry.tail"
+          ]
+        },
+        "textures": {
+          "array.glow": [
+            "texture.body_glow",
+            "texture.tail_glow"
+          ]
+        }
+      },
+      "materials": [
+        {
+          "*": "material.default"
+        }
+      ],
+      "geometry": "array.geos[math.clamp(query.variant, 0, 1)]",
+      "textures": [
+        "array.glow[math.clamp(query.variant, 0, 1)]"
+      ],
+      "part_visibility": [
+        {
+          "*": "query.mark_variant < 2"
+        }
+      ],
+      "ignore_lighting": true,
+      "light_color_multiplier": 1.8
+    }
+  }
+}

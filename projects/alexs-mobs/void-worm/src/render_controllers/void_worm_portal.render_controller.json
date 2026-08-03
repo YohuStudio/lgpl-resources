@@ -1,0 +1,38 @@
+{
+  "format_version": "1.8.0",
+  "render_controllers": {
+    "controller.render.yh_cultivation.void_worm_portal.default": {
+      "arrays": {
+        "textures": {
+          "array.grow": [
+            "texture.grow_0",
+            "texture.grow_1",
+            "texture.grow_2",
+            "texture.grow_3",
+            "texture.grow_4",
+            "texture.grow_5",
+            "texture.grow_6",
+            "texture.grow_7",
+            "texture.grow_8",
+            "texture.grow_9"
+          ],
+          "array.idle": [
+            "texture.idle_0",
+            "texture.idle_1",
+            "texture.idle_2"
+          ]
+        }
+      },
+      "materials": [
+        {
+          "*": "material.default"
+        }
+      ],
+      "geometry": "geometry.default",
+      "textures": [
+        "query.life_time < 1.0 ? array.grow[math.clamp(math.floor(query.life_time * 10), 0, 9)] : array.idle[math.mod(math.floor(query.life_time * 5), 3)]"
+      ],
+      "ignore_lighting": true
+    }
+  }
+}

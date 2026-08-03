@@ -1,0 +1,29 @@
+{
+  "format_version": "1.8.0",
+  "render_controllers": {
+    "controller.render.yh_cultivation.void_worm.default": {
+      "geometry": "geometry.default",
+      "materials": [
+        {
+          "*": "material.default"
+        }
+      ],
+      "textures": [
+        "texture.head"
+      ]
+    },
+    "controller.render.yh_cultivation.void_worm.glow": {
+      "geometry": "geometry.default",
+      "materials": [
+        {
+          "*": "material.default"
+        }
+      ],
+      "textures": [
+        "texture.head_glow"
+      ],
+      "ignore_lighting": true,
+      "light_color_multiplier": 1.8
+    }
+  }
+}

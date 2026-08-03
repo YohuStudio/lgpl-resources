@@ -1,0 +1,102 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.yh_cultivation.void_worm.none": {
+      "loop": true
+    },
+    "animation.yh_cultivation.void_worm.rotate_x": {
+      "loop": true,
+      "bones": {
+        "root": {
+          "rotation": [
+            "query.body_x_rotation",
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animation.yh_cultivation.void_worm.rotate_z": {
+      "loop": true,
+      "bones": {
+        "body": {
+          "rotation": [
+            0,
+            0,
+            "query.mod.rot_z"
+          ]
+        }
+      }
+    },
+    "animation.yh_cultivation.void_worm.open_mouth": {
+      "loop": "hold_on_last_frame",
+      "animation_length": 0.5,
+      "bones": {
+        "topjaw": {
+          "position": {
+            "0.0": [
+              0,
+              0,
+              0
+            ],
+            "0.1667": [
+              0,
+              5,
+              0
+            ]
+          },
+          "scale": {
+            "0.0": [
+              1,
+              1,
+              1
+            ],
+            "0.1667": [
+              1.5,
+              1,
+              1
+            ]
+          }
+        },
+        "bottomjaw": {
+          "position": {
+            "0.0": [
+              0,
+              0,
+              0
+            ],
+            "0.1667": [
+              0,
+              -5,
+              0
+            ]
+          },
+          "scale": {
+            "0.0": [
+              1,
+              1,
+              1
+            ],
+            "0.1667": [
+              1.5,
+              1,
+              1
+            ]
+          }
+        }
+      }
+    },
+    "animation.yh_cultivation.void_worm_shot.rotate": {
+      "loop": true,
+      "bones": {
+        "root": {
+          "rotation": [
+            "-query.anim_time * 360",
+            0,
+            0
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.yh_cultivation.void_worm_tail",
+				"texture_width": 256,
+				"texture_height": 256,
+				"visible_bounds_width": 5,
+				"visible_bounds_height": 5,
+				"visible_bounds_offset": [0, 1.5, 0]
+			},
+			"bones": [
+				{
+					"name": "root",
+					"pivot": [0, 13, 0]
+				},
+				{
+					"name": "body",
+					"parent": "root",
+					"pivot": [0, 13, 0],
+					"cubes": [
+						{"origin": [-8, -6, -16], "size": [16, 38, 35], "uv": [0, 0]}
+					]
+				},
+				{
+					"name": "frillstop_left",
+					"parent": "body",
+					"pivot": [8, 31, 0],
+					"rotation": [0, 0, 45.00011],
+					"cubes": [
+						{"origin": [8, 31, -16], "size": [0, 14, 38], "uv": [65, 36]}
+					]
+				},
+				{
+					"name": "frillstop_right",
+					"parent": "body",
+					"pivot": [-8, 31, 0],
+					"rotation": [0, 0, -45.00011],
+					"cubes": [
+						{"origin": [-8, 31, -16], "size": [0, 14, 38], "uv": [65, 36], "mirror": true}
+					]
+				},
+				{
+					"name": "frillsbottom_left",
+					"parent": "body",
+					"pivot": [8, -7, 0],
+					"rotation": [0, 0, 144.99843],
+					"cubes": [
+						{"origin": [8, -8, -16], "size": [0, 14, 38], "uv": [65, 36]}
+					]
+				},
+				{
+					"name": "frillsbottom_right",
+					"parent": "body",
+					"pivot": [-8, -7, 0],
+					"rotation": [0, 0, -144.99843],
+					"cubes": [
+						{"origin": [-8, -8, -16], "size": [0, 14, 38], "uv": [65, 36], "mirror": true}
+					]
+				}
+			]
+		}
+	]
+}

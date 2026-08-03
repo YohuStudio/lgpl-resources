@@ -1,0 +1,48 @@
+// __multiversion__
+// This signals the loading code to prepend either #version 100 or #version 300 es as apropriate.
+
+
+#include "fragmentVersionCentroidUV.h"
+#include "uniformEntityConstants.h"
+
+
+#include "uniformShaderConstants.h"
+#include "util.h"
+
+LAYOUT_BINDING(0) uniform sampler2D TEXTURE_0;
+LAYOUT_BINDING(1) uniform sampler2D TEXTURE_1;
+
+varying vec4 light;
+varying vec4 fogColor;
+
+#ifdef USE_OVERLAY
+    // When drawing horses on specific android devices, overlay color ends up being garbage data.
+    // Changing overlay color to high precision appears to fix the issue on devices tested
+	varying highp vec4 overlayColor;
+#endif
+
+void main()
+{
+	vec4 color = vec4(1.0);
+
+/////////////////////////////////////////////////////////
+    vec4 _Color0 = texture2D(TEXTURE_0, uv);
+    vec4 _Color1 = texture2D(TEXTURE_1, uv);
+
+    float time = overlayColor.r;
+    float t = clamp(time - 1.8, 0.0, 2.0) / 2.0;
+    color = mix(_Color0, _Color1, t);
+    //color = _Color0;
+
+	color *= light;
+
+	//apply fog
+	color.rgb = mix( color.rgb, fogColor.rgb, fogColor.a );
+
+    if(color.a <= 0.01){
+        discard;
+    }
+/////////////////////////////////////////////////////////
+
+	gl_FragColor = color;
+}
