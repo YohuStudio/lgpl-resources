@@ -9,6 +9,7 @@
 | 项目 | 内容 | 上游项目 | 许可证 |
 | --- | --- | --- | --- |
 | [Alex’s Mobs / Void Worm](projects/alexs-mobs/void-worm/) | 虚空蠕虫的 Bedrock / 中国版资源格式转换与适配 | [AlexModGuy/AlexsMobs](https://github.com/AlexModGuy/AlexsMobs) | LGPL-3.0-only |
+| [Dynamic Crosshair / Crosshairs](projects/dynamic-crosshair/crosshairs/) | 全部18种可见准星及空白图、基岩版路径、原图与校验清单 | [Crendgrim/DynamicCrosshair](https://github.com/Crendgrim/DynamicCrosshair) | LGPL v3（上游标记 LGPL-3.0） |
 
 ## 仓库约定
 

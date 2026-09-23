@@ -1,0 +1,333 @@
+{
+  "project": "Dynamic Crosshair",
+  "author": "Crendgrim",
+  "upstream": "https://github.com/Crendgrim/DynamicCrosshair",
+  "commit": "79cfff66629c7c2500491a8e849aeeb09a8647d1",
+  "license": "LGPL-3.0",
+  "retrieved": "2026-09-23",
+  "textures": [
+    {
+      "id": "dc_crosshair",
+      "name_zh": "十字",
+      "upstream_path": "src/main/resources/assets/dynamiccrosshair/textures/gui/sprites/crosshair/crosshair.png",
+      "path": "textures/yh_mch/dynamic_crosshair/crosshair.png",
+      "size": [
+        15,
+        15
+      ],
+      "origin": [
+        7.5,
+        7.5
+      ],
+      "sha256": "57153f38f27158789ca1401202b37f4c289b0293c336444a0aa7ec9dee393baf",
+      "git_blob": "195dd7f3b98f5ef1b29ba25e4040b2c4f9e1f4ba",
+      "blank": false
+    },
+    {
+      "id": "dc_cross-open",
+      "name_zh": "空心十字",
+      "upstream_path": "src/main/resources/assets/dynamiccrosshair/textures/gui/sprites/crosshair/cross-open.png",
+      "path": "textures/yh_mch/dynamic_crosshair/cross-open.png",
+      "size": [
+        15,
+        15
+      ],
+      "origin": [
+        7.5,
+        7.5
+      ],
+      "sha256": "16ebf88ad8d0e6358cd9d0d54b23d7cdab288ccc56534e11ef92ec7a6adc0d69",
+      "git_blob": "32c398907055a6c574bd379dfeaeacaef2f0d630",
+      "blank": false
+    },
+    {
+      "id": "dc_cross-open-diagonal",
+      "name_zh": "空心斜十字",
+      "upstream_path": "src/main/resources/assets/dynamiccrosshair/textures/gui/sprites/crosshair/cross-open-diagonal.png",
+      "path": "textures/yh_mch/dynamic_crosshair/cross-open-diagonal.png",
+      "size": [
+        15,
+        15
+      ],
+      "origin": [
+        7.5,
+        7.5
+      ],
+      "sha256": "3972f490f8eb12a788ad84eb90b906de06b814cad1ef17695f4884a36fde3698",
+      "git_blob": "2cfa52a62ff71925a099f7ef5a5ab30983ec1a30",
+      "blank": false
+    },
+    {
+      "id": "dc_circle",
+      "name_zh": "圆环",
+      "upstream_path": "src/main/resources/assets/dynamiccrosshair/textures/gui/sprites/crosshair/circle.png",
+      "path": "textures/yh_mch/dynamic_crosshair/circle.png",
+      "size": [
+        15,
+        15
+      ],
+      "origin": [
+        7.5,
+        7.5
+      ],
+      "sha256": "d1e000c28e800189f4b062ec0067acbbd73b1b3d018f39c5e1096a77dcf61cbf",
+      "git_blob": "8508fb9a9a2b69500a00d517da5c5708e2394d6e",
+      "blank": false
+    },
+    {
+      "id": "dc_circle-large",
+      "name_zh": "大圆环",
+      "upstream_path": "src/main/resources/assets/dynamiccrosshair/textures/gui/sprites/crosshair/circle-large.png",
+      "path": "textures/yh_mch/dynamic_crosshair/circle-large.png",
+      "size": [
+        15,
+        15
+      ],
+      "origin": [
+        7.5,
+        7.5
+      ],
+      "sha256": "4e3c9d8c2a1609ee8c64fcc6e8078e151834b63b517d30fed1862ae105a78fa1",
+      "git_blob": "d81dc2fcca9b30b457792cd68c6e12dfb71e3494",
+      "blank": false
+    },
+    {
+      "id": "dc_square",
+      "name_zh": "方框",
+      "upstream_path": "src/main/resources/assets/dynamiccrosshair/textures/gui/sprites/crosshair/square.png",
+      "path": "textures/yh_mch/dynamic_crosshair/square.png",
+      "size": [
+        15,
+        15
+      ],
+      "origin": [
+        7.5,
+        7.5
+      ],
+      "sha256": "8a745b5efb3603e358480c689a558fa6fbb0fdf88a89146b7f042a09dfa71c9c",
+      "git_blob": "e6f300c864222333ea01ebbce1294331259be867",
+      "blank": false
+    },
+    {
+      "id": "dc_square-large",
+      "name_zh": "大方框",
+      "upstream_path": "src/main/resources/assets/dynamiccrosshair/textures/gui/sprites/crosshair/square-large.png",
+      "path": "textures/yh_mch/dynamic_crosshair/square-large.png",
+      "size": [
+        15,
+        15
+      ],
+      "origin": [
+        7.5,
+        7.5
+      ],
+      "sha256": "f002b89015a9407c5f66ac6b34cbbf9ac0418152380dad1b0cd7473390c2007d",
+      "git_blob": "84cf33172e4a7806cd75d0848afd4563aa933556",
+      "blank": false
+    },
+    {
+      "id": "dc_diamond",
+      "name_zh": "菱形",
+      "upstream_path": "src/main/resources/assets/dynamiccrosshair/textures/gui/sprites/crosshair/diamond.png",
+      "path": "textures/yh_mch/dynamic_crosshair/diamond.png",
+      "size": [
+        15,
+        15
+      ],
+      "origin": [
+        7.5,
+        7.5
+      ],
+      "sha256": "38b65fdda968408bcc05dc15852ef144c203d080c813ef01ac857f40443bed96",
+      "git_blob": "5d8bc92cfa551d02df320df703d7e2aac012af38",
+      "blank": false
+    },
+    {
+      "id": "dc_diamond-large",
+      "name_zh": "大菱形",
+      "upstream_path": "src/main/resources/assets/dynamiccrosshair/textures/gui/sprites/crosshair/diamond-large.png",
+      "path": "textures/yh_mch/dynamic_crosshair/diamond-large.png",
+      "size": [
+        15,
+        15
+      ],
+      "origin": [
+        7.5,
+        7.5
+      ],
+      "sha256": "5313bd344a63cb94923583326a0bdb467480d3adfc8c4f9e1874f4b83948f977",
+      "git_blob": "96cfa4dcadcd28bcb44472302135c6a73b0c1b97",
+      "blank": false
+    },
+    {
+      "id": "dc_caret",
+      "name_zh": "尖角",
+      "upstream_path": "src/main/resources/assets/dynamiccrosshair/textures/gui/sprites/crosshair/caret.png",
+      "path": "textures/yh_mch/dynamic_crosshair/caret.png",
+      "size": [
+        15,
+        15
+      ],
+      "origin": [
+        7.5,
+        7.5
+      ],
+      "sha256": "665c9129ef23611e434cd2921c7c1bbf2f6ca542dcf20caff490e6bce3091a3b",
+      "git_blob": "3388881247b4384d5770cd8f8e9cc6beab13dc5e",
+      "blank": false
+    },
+    {
+      "id": "dc_dot",
+      "name_zh": "圆点",
+      "upstream_path": "src/main/resources/assets/dynamiccrosshair/textures/gui/sprites/crosshair/dot.png",
+      "path": "textures/yh_mch/dynamic_crosshair/dot.png",
+      "size": [
+        15,
+        15
+      ],
+      "origin": [
+        7.5,
+        7.5
+      ],
+      "sha256": "981d332a044552b9138ef4e04c533708d8a5c52e73cb938f8a607ea2cb5208e5",
+      "git_blob": "0b1cd0274a1a47e7b14be2ffc4c18d14a0018fd8",
+      "blank": false
+    },
+    {
+      "id": "dc_cross-diagonal-small",
+      "name_zh": "小斜十字",
+      "upstream_path": "src/main/resources/assets/dynamiccrosshair/textures/gui/sprites/crosshair/cross-diagonal-small.png",
+      "path": "textures/yh_mch/dynamic_crosshair/cross-diagonal-small.png",
+      "size": [
+        15,
+        15
+      ],
+      "origin": [
+        7.5,
+        7.5
+      ],
+      "sha256": "01ab723eb5245d3c53ba15835b3c7fa5d90e8ba531f505866d154fc6fb43c0bd",
+      "git_blob": "60ae3fd8069ad7d647276934367eed9568ec3d0d",
+      "blank": false
+    },
+    {
+      "id": "dc_brackets",
+      "name_zh": "直角框",
+      "upstream_path": "src/main/resources/assets/dynamiccrosshair/textures/gui/sprites/crosshair/brackets.png",
+      "path": "textures/yh_mch/dynamic_crosshair/brackets.png",
+      "size": [
+        15,
+        15
+      ],
+      "origin": [
+        7.5,
+        7.5
+      ],
+      "sha256": "450b8597b902087b1276de2a6e7736965689866bb18b7c5e7f34990e9f61ca44",
+      "git_blob": "1f2b3403e6e691a9954e133793ddf4c3249bbe81",
+      "blank": false
+    },
+    {
+      "id": "dc_brackets-bottom",
+      "name_zh": "下角框",
+      "upstream_path": "src/main/resources/assets/dynamiccrosshair/textures/gui/sprites/crosshair/brackets-bottom.png",
+      "path": "textures/yh_mch/dynamic_crosshair/brackets-bottom.png",
+      "size": [
+        15,
+        15
+      ],
+      "origin": [
+        7.5,
+        7.5
+      ],
+      "sha256": "c518a0dde8d630b3c9df10f6e50c271c0c7ce4b917058c914e59c736df1e4da9",
+      "git_blob": "691d43148c87ded652d4d7bc215fbd5e1db98932",
+      "blank": false
+    },
+    {
+      "id": "dc_brackets-top",
+      "name_zh": "上角框",
+      "upstream_path": "src/main/resources/assets/dynamiccrosshair/textures/gui/sprites/crosshair/brackets-top.png",
+      "path": "textures/yh_mch/dynamic_crosshair/brackets-top.png",
+      "size": [
+        15,
+        15
+      ],
+      "origin": [
+        7.5,
+        7.5
+      ],
+      "sha256": "3dccc8fe4296eb510b8339a148d2a9053d6e3eedce5e0ecfbc5fb4058bde3862",
+      "git_blob": "76040bdcab2962883f52dd5018dce3f5f35ae35f",
+      "blank": false
+    },
+    {
+      "id": "dc_brackets-round",
+      "name_zh": "圆角框",
+      "upstream_path": "src/main/resources/assets/dynamiccrosshair/textures/gui/sprites/crosshair/brackets-round.png",
+      "path": "textures/yh_mch/dynamic_crosshair/brackets-round.png",
+      "size": [
+        15,
+        15
+      ],
+      "origin": [
+        7.5,
+        7.5
+      ],
+      "sha256": "007e865e8330bf4f65a84c3e2f41ae81dbc7f1e73394bf497d27df473a9d91c4",
+      "git_blob": "72a2cf56daec7b8cecd0fb13d165bc8a461d013e",
+      "blank": false
+    },
+    {
+      "id": "dc_lines",
+      "name_zh": "四线",
+      "upstream_path": "src/main/resources/assets/dynamiccrosshair/textures/gui/sprites/crosshair/lines.png",
+      "path": "textures/yh_mch/dynamic_crosshair/lines.png",
+      "size": [
+        15,
+        15
+      ],
+      "origin": [
+        7.5,
+        7.5
+      ],
+      "sha256": "f820b81c48e6f0e291b9cf1da7e0f5b3582f7ed84d0a4848e590083a9ab6105e",
+      "git_blob": "1b09687f22ee166a61b47e174e604a26554c1dae",
+      "blank": false
+    },
+    {
+      "id": "dc_line-bottom",
+      "name_zh": "下横线",
+      "upstream_path": "src/main/resources/assets/dynamiccrosshair/textures/gui/sprites/crosshair/line-bottom.png",
+      "path": "textures/yh_mch/dynamic_crosshair/line-bottom.png",
+      "size": [
+        15,
+        15
+      ],
+      "origin": [
+        7.5,
+        7.5
+      ],
+      "sha256": "7abccddbeba461803a6869f07b61a1852fd2381c2fac1947fc089442c10017b3",
+      "git_blob": "1d3bc002f4f8d536e08b6efc1494edf4eea979a1",
+      "blank": false
+    },
+    {
+      "id": "dc_empty",
+      "name_zh": "空白",
+      "upstream_path": "src/main/resources/assets/dynamiccrosshair/textures/gui/sprites/crosshair/empty.png",
+      "path": "textures/yh_mch/dynamic_crosshair/empty.png",
+      "size": [
+        15,
+        15
+      ],
+      "origin": [
+        7.5,
+        7.5
+      ],
+      "sha256": "78673db305c0f86c331e811efea0dffd43f6fda7a4e92a7060085edc8bec9288",
+      "git_blob": "8eaeffe7dd9cd2de6a005cd0a6cc90ca94aa77ab",
+      "blank": true
+    }
+  ]
+}
